@@ -1,0 +1,57 @@
+# ============================================================
+# Xcode
+# ============================================================
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode user-specific settings
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Xcode build output
+build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Swift Package Manager
+.swiftpm/
+*.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code signing — NEVER commit
+*.p12
+*.mobileprovision
+*.cer
+*.p8
+
+# Environment / secrets
+.env
+Secrets.swift
+Config.xcconfig
+
+# Simulator
+*.app

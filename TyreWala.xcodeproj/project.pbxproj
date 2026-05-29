@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA1015789A070CD16AB91D47 /* TyreWalaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADB965AECB1E5070E16D1783 /* TyreWalaApp.swift */; };
+		2E6A80331932719990E5FDA8 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B8D16E9F1C23C4ECA010F6A /* Models.swift */; };
+		579F6000E60CBE535AC0B337 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A162F0E4E745A90BC6CF3726 /* AppTheme.swift */; };
+		1BF30279300788A264E84198 /* DemoDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */; };
+		D4C3FD3C5613100CA4D03C7D /* GlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F401D101C1C0CD9CDE9115AF /* GlassComponents.swift */; };
+		48D75D49CB4AD2535516C694 /* BottomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBCC4060FAF7E7B47996148B /* BottomTabBar.swift */; };
+		2A50FD19C850948E39345702 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D659FC5146BBE37133348C /* LoginView.swift */; };
+		874FE6FAEAA6E9B21F72F71A /* OtpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B887D1F8877AA17C1C6AD5C /* OtpView.swift */; };
+		D8AD9AF3091D0A413212EC3D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78E5BC79CD16186CB9DDE64C /* HomeView.swift */; };
+		7647CD81D988DA1E3B2AE182 /* BookingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBAE9AC909504729C143C6DB /* BookingView.swift */; };
+		34AD03A83DB5D8E5F87A20E2 /* GarageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B42E552E2FAEFC59D85983 /* GarageView.swift */; };
+		6E213E6D2D3755DAC240A532 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E049517D9F877C2DC85FCB03 /* HistoryView.swift */; };
+		A239FF2268B38C303B583F7D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C701D217648D4AD3B0BDF68 /* ProfileView.swift */; };
+		83F1489941B06EDE9A9CFA32 /* AddAddressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD2F36CE86CEDDA524EDE38 /* AddAddressView.swift */; };
+		71177DD0BA1BE2A0233DA735 /* TyreShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B70883A097AC5111BFCDF3 /* TyreShopView.swift */; };
+		3F40846C6D02EEC040B20F6F /* TyreDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DB47FF5AA2CD7C5EA3C183 /* TyreDetailView.swift */; };
+		661ED522B2DC7746BA0B8358 /* TrackingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBD872F3EF8B06A8C8B291B8 /* TrackingView.swift */; };
+		BF8B815E03561E1FDA78B635 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3FB4FB52D9AB8F75E8E4BD /* MainTabView.swift */; };
+		8D5B966B9CB2C1AE16F8F661 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4B61AB3EE685B6342635A2 /* OnboardingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		ADB965AECB1E5070E16D1783 /* TyreWalaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyreWalaApp.swift; sourceTree = "<group>"; };
+		3B8D16E9F1C23C4ECA010F6A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A162F0E4E745A90BC6CF3726 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDataSource.swift; sourceTree = "<group>"; };
+		F401D101C1C0CD9CDE9115AF /* GlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassComponents.swift; sourceTree = "<group>"; };
+		FBCC4060FAF7E7B47996148B /* BottomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomTabBar.swift; sourceTree = "<group>"; };
+		47D659FC5146BBE37133348C /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		5B887D1F8877AA17C1C6AD5C /* OtpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtpView.swift; sourceTree = "<group>"; };
+		78E5BC79CD16186CB9DDE64C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		EBAE9AC909504729C143C6DB /* BookingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingView.swift; sourceTree = "<group>"; };
+		59B42E552E2FAEFC59D85983 /* GarageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageView.swift; sourceTree = "<group>"; };
+		E049517D9F877C2DC85FCB03 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		7C701D217648D4AD3B0BDF68 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		DCD2F36CE86CEDDA524EDE38 /* AddAddressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAddressView.swift; sourceTree = "<group>"; };
+		17B70883A097AC5111BFCDF3 /* TyreShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyreShopView.swift; sourceTree = "<group>"; };
+		47DB47FF5AA2CD7C5EA3C183 /* TyreDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyreDetailView.swift; sourceTree = "<group>"; };
+		BBD872F3EF8B06A8C8B291B8 /* TrackingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingView.swift; sourceTree = "<group>"; };
+		4F3FB4FB52D9AB8F75E8E4BD /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		5F4B61AB3EE685B6342635A2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		67921BA991E985B2A97454A8 /* TyreWala.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TyreWala.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				9CE2D575DFA1A77F09A68B95 /* TyreWala */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				67921BA991E985B2A97454A8 /* TyreWala.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9CE2D575DFA1A77F09A68B95 /* TyreWala */ = {
+			isa = PBXGroup;
+			children = (
+				06DED7AE4815CE08F1FE0CCF /* Data */,
+				BC8E6A5FDB0FEE50AF1B10E7 /* Models */,
+				12EF7875862F3BB69D3F44C9 /* Theme */,
+				F867080DDDCAA8CC74A91BE2 /* Views */,
+				ADB965AECB1E5070E16D1783 /* TyreWalaApp.swift */,
+			);
+			path = TyreWala;
+			sourceTree = "<group>";
+		};
+		06DED7AE4815CE08F1FE0CCF /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BC8E6A5FDB0FEE50AF1B10E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3B8D16E9F1C23C4ECA010F6A /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		12EF7875862F3BB69D3F44C9 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				A162F0E4E745A90BC6CF3726 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		F867080DDDCAA8CC74A91BE2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				59EBEE17277F659FB412D527 /* Address */,
+				660B0A024FB0ABBF54167C28 /* Auth */,
+				6F8FDB6F72A17C9697B10357 /* Booking */,
+				7ED8C70510190B876F51EFCA /* Components */,
+				63365A31BB80D584C6463458 /* Garage */,
+				C989D5D952ADDDC03A370BCC /* History */,
+				512819E900B599431DEAFE91 /* Home */,
+				B42C39A81E165C06D871A59A /* Main */,
+				CE27E809A0465CD61587D642 /* Onboarding */,
+				AD175D30C8DBFF98D4C4A07F /* Profile */,
+				0E5A6726A2026F309534830E /* Shop */,
+				A3E76B65CA21A0D9B261A43D /* Tracking */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		59EBEE17277F659FB412D527 /* Address */ = {
+			isa = PBXGroup;
+			children = (
+				DCD2F36CE86CEDDA524EDE38 /* AddAddressView.swift */,
+			);
+			path = Address;
+			sourceTree = "<group>";
+		};
+		660B0A024FB0ABBF54167C28 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				47D659FC5146BBE37133348C /* LoginView.swift */,
+				5B887D1F8877AA17C1C6AD5C /* OtpView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		6F8FDB6F72A17C9697B10357 /* Booking */ = {
+			isa = PBXGroup;
+			children = (
+				EBAE9AC909504729C143C6DB /* BookingView.swift */,
+			);
+			path = Booking;
+			sourceTree = "<group>";
+		};
+		7ED8C70510190B876F51EFCA /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FBCC4060FAF7E7B47996148B /* BottomTabBar.swift */,
+				F401D101C1C0CD9CDE9115AF /* GlassComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		63365A31BB80D584C6463458 /* Garage */ = {
+			isa = PBXGroup;
+			children = (
+				59B42E552E2FAEFC59D85983 /* GarageView.swift */,
+			);
+			path = Garage;
+			sourceTree = "<group>";
+		};
+		C989D5D952ADDDC03A370BCC /* History */ = {
+			isa = PBXGroup;
+			children = (
+				E049517D9F877C2DC85FCB03 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		512819E900B599431DEAFE91 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				78E5BC79CD16186CB9DDE64C /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B42C39A81E165C06D871A59A /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				4F3FB4FB52D9AB8F75E8E4BD /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		CE27E809A0465CD61587D642 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				5F4B61AB3EE685B6342635A2 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AD175D30C8DBFF98D4C4A07F /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				7C701D217648D4AD3B0BDF68 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		0E5A6726A2026F309534830E /* Shop */ = {
+			isa = PBXGroup;
+			children = (
+				47DB47FF5AA2CD7C5EA3C183 /* TyreDetailView.swift */,
+				17B70883A097AC5111BFCDF3 /* TyreShopView.swift */,
+			);
+			path = Shop;
+			sourceTree = "<group>";
+		};
+		A3E76B65CA21A0D9B261A43D /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				BBD872F3EF8B06A8C8B291B8 /* TrackingView.swift */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		147982BEBBBCF1EA792C8730 /* TyreWala */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0940312D5B1CC5AC53510955;
+			buildPhases = (
+				0E1EEB3C39FA70BFD3E6FEB0 /* Sources */,
+				781B1EA3DCD06C2932EFB49A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TyreWala;
+			productName = TyreWala;
+			productReference = 67921BA991E985B2A97454A8 /* TyreWala.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A714FD6B079E972445851C7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					147982BEBBBCF1EA792C8730 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = ED1E725F939981FEAA4F7D8B;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			productRefGroup = B88D7E26791946AEFDCC8BB7;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				147982BEBBBCF1EA792C8730 /* TyreWala */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		781B1EA3DCD06C2932EFB49A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E1EEB3C39FA70BFD3E6FEB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA1015789A070CD16AB91D47 /* TyreWalaApp.swift in Sources */,
+				2E6A80331932719990E5FDA8 /* Models.swift in Sources */,
+				579F6000E60CBE535AC0B337 /* AppTheme.swift in Sources */,
+				1BF30279300788A264E84198 /* DemoDataSource.swift in Sources */,
+				D4C3FD3C5613100CA4D03C7D /* GlassComponents.swift in Sources */,
+				48D75D49CB4AD2535516C694 /* BottomTabBar.swift in Sources */,
+				2A50FD19C850948E39345702 /* LoginView.swift in Sources */,
+				874FE6FAEAA6E9B21F72F71A /* OtpView.swift in Sources */,
+				D8AD9AF3091D0A413212EC3D /* HomeView.swift in Sources */,
+				7647CD81D988DA1E3B2AE182 /* BookingView.swift in Sources */,
+				34AD03A83DB5D8E5F87A20E2 /* GarageView.swift in Sources */,
+				6E213E6D2D3755DAC240A532 /* HistoryView.swift in Sources */,
+				A239FF2268B38C303B583F7D /* ProfileView.swift in Sources */,
+				83F1489941B06EDE9A9CFA32 /* AddAddressView.swift in Sources */,
+				71177DD0BA1BE2A0233DA735 /* TyreShopView.swift in Sources */,
+				3F40846C6D02EEC040B20F6F /* TyreDetailView.swift in Sources */,
+				661ED522B2DC7746BA0B8358 /* TrackingView.swift in Sources */,
+				BF8B815E03561E1FDA78B635 /* MainTabView.swift in Sources */,
+				8D5B966B9CB2C1AE16F8F661 /* OnboardingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+
+		6E276BAF90A27F40855C1431 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DE205C772D072C16E46C0330 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		097E7CFCCC5B6D6521DA7806 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER = com.tyrewala.app;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tyrewala.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5C6A40B9D7D7215041AA086B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER = com.tyrewala.app;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tyrewala.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+
+		ED1E725F939981FEAA4F7D8B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E276BAF90A27F40855C1431 /* Debug */,
+				DE205C772D072C16E46C0330 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0940312D5B1CC5AC53510955 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				097E7CFCCC5B6D6521DA7806 /* Debug */,
+				5C6A40B9D7D7215041AA086B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 6A714FD6B079E972445851C7 /* Project object */;
+}
