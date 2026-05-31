@@ -5,6 +5,7 @@ struct OtpView: View {
     let sessionToken: String
 
     @AppStorage("isLoggedIn") private var isLoggedIn = false
+    @EnvironmentObject var api: APIRepository
     @State private var otpDigits = Array(repeating: "", count: 6)
     @State private var isLoading = false
     @State private var resendCountdown = 60
@@ -65,11 +66,13 @@ struct OtpView: View {
                         .foregroundColor(.errorRed)
                 }
 
-                // Hint
-                Text("Use any 6-digit OTP (demo)")
-                    .font(.labelSmall)
-                    .foregroundColor(.textHint)
-                    .frame(maxWidth: .infinity)
+                // Hint (MVP: OTP shown in response; production: arrives via SMS)
+                if !sessionToken.isEmpty {
+                    Text("OTP: \(sessionToken)")
+                        .font(.labelSmall)
+                        .foregroundColor(.amberAccent)
+                        .frame(maxWidth: .infinity)
+                }
 
                 GlassButton(title: "Verify OTP", isLoading: isLoading) { verifyOtp() }
 
@@ -109,9 +112,14 @@ struct OtpView: View {
         guard otp.count == 6 else { return }
         isLoading = true
         errorMessage = nil
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
+        Task {
+            let success = await api.verifyOtp(phone: phoneNumber, otp: otp)
             isLoading = false
-            isLoggedIn = true
+            if success {
+                isLoggedIn = true
+            } else {
+                errorMessage = api.errorMessage ?? "Verification failed. Please try again."
+            }
         }
     }
 }

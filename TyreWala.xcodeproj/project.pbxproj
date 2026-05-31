@@ -26,12 +26,29 @@
 		661ED522B2DC7746BA0B8358 /* TrackingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBD872F3EF8B06A8C8B291B8 /* TrackingView.swift */; };
 		BF8B815E03561E1FDA78B635 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3FB4FB52D9AB8F75E8E4BD /* MainTabView.swift */; };
 		8D5B966B9CB2C1AE16F8F661 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F4B61AB3EE685B6342635A2 /* OnboardingView.swift */; };
+		BB001111222233334444BBB1 /* APIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA001111222233334444AAA1 /* APIModels.swift */; };
+		BB001111222233334444BBB2 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA001111222233334444AAA2 /* APIClient.swift */; };
+		BB001111222233334444BBB3 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA001111222233334444AAA3 /* APIService.swift */; };
+		BB001111222233334444BBB4 /* APIRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA001111222233334444AAA4 /* APIRepository.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		ADB965AECB1E5070E16D1783 /* TyreWalaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyreWalaApp.swift; sourceTree = "<group>"; };
 		3B8D16E9F1C23C4ECA010F6A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		A162F0E4E745A90BC6CF3726 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+
+		CC001111222233334444CCC1 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				AA001111222233334444AAA1 /* APIModels.swift */,
+				AA001111222233334444AAA2 /* APIClient.swift */,
+				AA001111222233334444AAA3 /* APIService.swift */,
+				AA001111222233334444AAA4 /* APIRepository.swift */,
+			);
+			name = Network;
+			path = Network;
+			sourceTree = "<group>";
+		};
 		BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDataSource.swift; sourceTree = "<group>"; };
 		F401D101C1C0CD9CDE9115AF /* GlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassComponents.swift; sourceTree = "<group>"; };
 		FBCC4060FAF7E7B47996148B /* BottomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomTabBar.swift; sourceTree = "<group>"; };
@@ -49,6 +66,10 @@
 		4F3FB4FB52D9AB8F75E8E4BD /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		5F4B61AB3EE685B6342635A2 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		67921BA991E985B2A97454A8 /* TyreWala.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TyreWala.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA001111222233334444AAA1 /* APIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIModels.swift; sourceTree = "<group>"; };
+		AA001111222233334444AAA2 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		AA001111222233334444AAA3 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		AA001111222233334444AAA4 /* APIRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -83,7 +104,20 @@
 		06DED7AE4815CE08F1FE0CCF /* Data */ = {
 			isa = PBXGroup;
 			children = (
-				BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */,
+		
+		CC001111222233334444CCC1 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				AA001111222233334444AAA1 /* APIModels.swift */,
+				AA001111222233334444AAA2 /* APIClient.swift */,
+				AA001111222233334444AAA3 /* APIService.swift */,
+				AA001111222233334444AAA4 /* APIRepository.swift */,
+			);
+			name = Network;
+			path = Network;
+			sourceTree = "<group>";
+		};
+		BF069315973BAD7D16B3EAB7 /* DemoDataSource.swift */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -308,6 +342,10 @@
 				661ED522B2DC7746BA0B8358 /* TrackingView.swift in Sources */,
 				BF8B815E03561E1FDA78B635 /* MainTabView.swift in Sources */,
 				8D5B966B9CB2C1AE16F8F661 /* OnboardingView.swift in Sources */,
+				BB001111222233334444BBB1 /* APIModels.swift in Sources */,
+				BB001111222233334444BBB2 /* APIClient.swift in Sources */,
+				BB001111222233334444BBB3 /* APIService.swift in Sources */,
+				BB001111222233334444BBB4 /* APIRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

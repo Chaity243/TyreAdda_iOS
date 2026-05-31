@@ -4,8 +4,10 @@ struct LoginView: View {
     @State private var phoneNumber = ""
     @State private var isLoading = false
     @State private var navigateToOtp = false
-    @State private var sessionToken = ""
+    @State private var sessionToken = ""       // MVP: holds OTP returned by API
+    @State private var errorMessage: String? = nil
     @FocusState private var isFocused: Bool
+    @EnvironmentObject var api: APIRepository
 
     var body: some View {
         NavigationStack {
@@ -135,9 +137,12 @@ struct LoginView: View {
     private func sendOtp() {
         guard phoneNumber.count == 10 else { return }
         isLoading = true
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
+        errorMessage = nil
+        Task {
+            let otp = await api.sendOtp(phone: phoneNumber)
             isLoading = false
-            sessionToken = "demo_session_token_123"
+            // In MVP the API returns the OTP in the response body
+            sessionToken = otp ?? ""
             navigateToOtp = true
         }
     }
